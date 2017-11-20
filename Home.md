@@ -16,7 +16,7 @@ In each of the component, there are the API calls corresponding (/login for Logi
 **Different problems:**
 For now there are no visual error feedback.
 
-When there are problems, there should be some red messages displaying for the user to see.
+When there are problems, there should be some red messages displayed for the user to see.
 
 The code could be more commented, for example, for the parameters (what there are used for, where ect ...).
 There is no work on the design yet, so it doesn't look nice.
