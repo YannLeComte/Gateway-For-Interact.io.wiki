@@ -15,9 +15,12 @@ In each of the component, there are the API calls corresponding (/login for Logi
 
 **Different problems:**
 For now there are no visual error feedback.
-When there are problems there should be some red messages displaying for the user.
-The code could be more commented, for example, for the parameters (what there are used for, where ect ...)
+
+When there are problems, there should be some red messages displaying for the user to see.
+
+The code could be more commented, for example, for the parameters (what there are used for, where ect ...).
 There is no work on the design yet, so it doesn't look nice.
+Finally, the code should be cleaned and optimized in the next version.
 
 **If you want to try the project**
 As this project works with a local node.js server, it couldn't get the HTTP requests without errors because of cross-origin-domain. I suppose, because the API website is in httpS and the local server in HTTP.
