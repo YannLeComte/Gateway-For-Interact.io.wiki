@@ -2,10 +2,12 @@
 ## First iteration:
 
 **Functionalities:**
+
 In the first iteraction, it's possible to login with the staging interact.io, email and password.
 Once that is done, you will see the name, email and phone number of your contacts.
 
 **How it works:**
+
 In this version there is only 2 components: The Login and the Contacts component.
 In each of the component, there are the API calls corresponding (/login for LoginComponent and /contacts for ContactsComponent). There is also the results of the API call (called "results"), and different other elements that might be useful to display (name, authToken ...).
 
@@ -14,6 +16,7 @@ In each of the component, there are the API calls corresponding (/login for Logi
 
 
 **Different problems:**
+
 For now there are no visual error feedback.
 
 When there are problems, there should be some red messages displayed for the user to see.
@@ -22,8 +25,11 @@ The code could be more commented, for example, for the parameters (what there ar
 There is no work on the design yet, so it doesn't look nice.
 Finally, the code should be cleaned and optimized in the next version.
 
-**If you want to try the project**
-As this project works with a local node.js server, it couldn't get the HTTP requests without errors because of cross-origin-domain. I suppose, because the API website is in httpS and the local server in HTTP.
+**If you want to try the project:**
+
+As this project works with a local node.js server, I couldn't get the HTTP requests without errors because of cross-origin-domain. I suppose, because the API website is in httpS
+***
+ and the local server in HTTP.
 
 To work around this problem I installed a google chrome plugin called Allow-Control-Origin:*
 
