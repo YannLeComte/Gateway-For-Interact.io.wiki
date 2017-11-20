@@ -17,5 +17,16 @@ In each of the component, there are the API calls corresponding (/login for Logi
 For now there are no visual error feedback.
 When there are problems there should be some red messages displaying for the user.
 The code could be more commented, for example, for the parameters (what there are used for, where ect ...)
+There is no work on the design yet, so it doesn't look nice.
+
+**If you want to try the project**
+As this project works with a local node.js server, it couldn't get the HTTP requests without errors because of cross-origin-domain. I suppose, because the API website is in httpS and the local server in HTTP.
+To work around this problem I installed a google chrome plugin called Allow-Control-Origin:*
+You can find it here: https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en
+Once that is done, find a terminal and:
+- go in the project folder
+- do "npm build" 
+- do "npm start"
+- Open Google chrome and go to "http://localhost:4200/"
 
 
