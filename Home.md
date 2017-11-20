@@ -3,7 +3,7 @@
 
 **Functionalities:**
 In the first iteraction, it's possible to login with the staging interact.io, email and password.
-Once that is done, you will see the name, email and phone number of you contacts.
+Once that is done, you will see the name, email and phone number of your contacts.
 
 **How it works:**
 In this version there is only 2 components: The Login and the Contacts component.
