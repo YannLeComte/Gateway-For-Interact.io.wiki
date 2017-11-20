@@ -27,16 +27,14 @@ Finally, the code should be cleaned and optimized in the next version.
 
 **If you want to try the project:**
 
-As this project works with a local node.js server, I couldn't get the HTTP requests without errors because of cross-origin-domain. I suppose, because the API website is in httpS
-***
- and the local server in HTTP.
+As this project works with a local node.js server, I couldn't get the HTTP requests without errors because of cross-origin-domain. I suppose, because the API website is in httpS and the local server in HTTP.
 
-To work around this problem I installed a google chrome plugin called Allow-Control-Origin:*
+To work around this problem I installed a google chrome extention called "Allow-Control-Origin:*"
+(I will try to find a better solution, for a further iteration)
+You can find the extention here: https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en
 
-You can find it here: https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en
-
-Once that is done, find a terminal and:
-- go in the project folder
+Once the extention is installed, and the cross-origin ressource enabled, go in a terminal and:
+- go in the project folder with "cd "
 - do "npm build" 
 - do "npm start"
 - Open Google chrome and go to "http://localhost:4200/"
