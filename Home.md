@@ -1,5 +1,3 @@
-__TOC__
-
 # 1. Application historic
 ## 1.1 First iteration:
 
