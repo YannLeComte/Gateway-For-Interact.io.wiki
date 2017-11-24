@@ -45,7 +45,7 @@ Even if the design start to be better. There could be some improvements on the r
 Error management, if the user enter a wrong id or password.
 Remember the user, so if he leaves the page. He will still be logged in.
 
-## 1.3.1 How it works:
+### 1.3.1 How it works:
 
 For the error management, if the login http request fails, a parameter of the component is set.
 The parameter is then, linked to the interface.
@@ -53,7 +53,7 @@ The parameter is then, linked to the interface.
 To remember the user, I'm setting a cookie with the authentication token.
 So if the cookie is set, a request is done to get the user from the token.
 
-## 1.3.2 Different problems
+### 1.3.2 Different problems
 
 The design of the app could still be improved, especially on mobile.
 I wasn't sure about the content, so the footer is empty for now.
